@@ -77,10 +77,10 @@ packages:
     dependency: "direct main"
     description:
       name: dynamsoft_capture_vision_flutter
-      sha256: "34fe3747364d15f2752fee3702235415b28e2e284ada8463a83a67c9c1950896"
+      sha256: "7699fe96a2afc6213422c16e580da0af578587fa0f34ae14f2ec670a4d5c39de"
       url: "https://pub.dev"
     source: hosted
-    version: "3.6.2000"
+    version: "3.6.6000"
   fake_async:
     dependency: transitive
     description:
